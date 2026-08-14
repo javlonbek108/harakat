@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Animatsiya</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial;
+      padding: 50px;
+      background-color: #f0f0f0;
+    }
+
+    .quti {
+      width: 100px;
+      height: 100px;
+      background-color: #00529F;
+      margin: 40px auto;
+      border-radius: 10px;
+      animation: aylanish 3s linear infinite;
+    }
+
+    @keyframes aylanish {
+      from {
+        transform: rotate(0deg);
+      }
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    .pulslash {
+      width: 100px;
+      height: 100px;
+      background-color: #FEBE10;
+      margin: 40px auto;
+      border-radius: 50%;
+      animation: puls 1.5s ease-in-out infinite;
+    }
+
+    @keyframes puls {
+      0% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.3);
+      }
+      100% {
+        transform: scale(1);
+      }
+    }
+
+    .tugma {
+      padding: 15px 30px;
+      font-size: 18px;
+      background-color: #cc0000;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .tugma:hover {
+      background-color: #990000;
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>CSS Animatsiya 🎬</h1>
+
+  <h3>1. Doimiy aylanuvchi quti:</h3>
+  <div class="quti"></div>
+
+  <h3>2. Pulslovchi doira:</h3>
+  <div class="pulslash"></div>
+
+  <h3>3. Sichqoncha ustiga kelganda kattalashuvchi tugma:</h3>
+  <button class="tugma">Ustiga keling!</button>
+
+</body>
+</html>
